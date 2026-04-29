@@ -36,6 +36,7 @@ const INTERNAL_CONTENT_PREFIXES = [
   '<command-message>',
   '<command-args>',
   '<local-command-stdout>',
+  '<local-command-caveat>',
   '<system-reminder>',
   'Caveat:',
   'This session is being continued from a previous',
